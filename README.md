@@ -5,12 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rahulkashyap31" alt="rahulkashyap31" /></a> </p>
 
-- 🌱 I’m currently learning **Python**
-
-- 📝 I regularly write articles on [https://www.nomadyogis.in/](https://www.nomadyogis.in/)
-
-- 💬 Ask me about **anything**
-
 - 📫 How to reach me **rhul.kashyap@gmail.com**
 
 - ⚡ Fun fact **Love to travel**
