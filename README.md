@@ -3,8 +3,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rahulkashyap31" alt="rahulkashyap31" /></a> </p>
 
-- 📫 How to reach me **rhul.kashyap@gmail.com**
+[![trophy](https://github-profile-trophy.vercel.app/?username=rahulkashyap31)](https://github.com/ryo-ma/github-profile-trophy)
 
+- 📫 How to reach me **rhul.kashyap@gmail.com**
 - ⚡ Fun fact **Love to travel**
 
 <h3 align="left">Connect with me:</h3>
