@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Rahul Kashyap</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate developer from India</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rahulkashyap31" alt="rahulkashyap31" /></a> </p>
 
 - 📫 How to reach me **rhul.kashyap@gmail.com**
 - ⚡ Fun fact **Love to travel**
